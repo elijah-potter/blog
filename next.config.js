@@ -44,6 +44,27 @@ module.exports = {
 				permanent: true,
 			},
 			{
+				source: "/articles/of_course_it_is_that_easy",
+				destination:
+					"/articles/prompting_large_language_models_in_bash_scripts",
+				permanent: true,
+			},
+			{
+				source: "/articles/speeding_up_my_LLM_workflow",
+				destination: "/articles/using_codex_is_a_lot_like_baking",
+				permanent: true,
+			},
+			{
+				source: "/articles/wordpress%3F_yes",
+				destination: "/articles/using_headless_wordpress",
+				permanent: true,
+			},
+			{
+				source: "/articles/building_a_software_renderer_from_scratch",
+				destination: "/articles/building_a_software_render_engine_from_scratch",
+				permanent: true,
+			},
+			{
 				source: "/articles",
 				destination: "/",
 				permanent: true,
