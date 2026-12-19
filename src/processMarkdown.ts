@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import bash from "highlight.js/lib/languages/bash";
 import javascript from "highlight.js/lib/languages/javascript";
+import markdown from "highlight.js/lib/languages/markdown";
 import rust from "highlight.js/lib/languages/rust";
 import { LRUCache } from "lru-cache";
 import rehypeHighlight from "rehype-highlight";
@@ -35,7 +36,7 @@ const processor = unified()
 	.use(remarkMath)
 	.use(remarkGfm)
 	.use(remarkRehype, { allowDangerousHtml: true })
-	.use(rehypeHighlight, { languages: { rust, bash, javascript } })
+	.use(rehypeHighlight, { languages: { rust, bash, javascript, markdown } })
 	.use(remarkKatex)
 	.use(rehypeTitleFigure)
 	.use(rehypeStringify, { allowDangerousHtml: true });

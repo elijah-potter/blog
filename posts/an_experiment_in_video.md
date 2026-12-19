@@ -26,7 +26,8 @@ The one I've attached below feels a little… over the top.
 
 <details>
 <summary><code>SKILL.md</code></summary>
-<code>
+
+```markdown
 --- 
 skill: create-narrated-video
 description: The skill for generating narrated videos.
@@ -65,7 +66,8 @@ Here are some tips for how to excel at some relevant tasks:
 - If the video has a primary speaker, ask for that person's script.
 - Use JavaScript to generate the primary video elements, including text, iconography, and motion.
 - Make sure it is clear what the target audience 
-</code>
+```
+
 </details>
 
 <video width="100%" controls playsinline src="/videos/harper_commas.mp4"></video>
