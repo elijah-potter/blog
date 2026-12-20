@@ -70,4 +70,4 @@ Here are some tips for how to excel at some relevant tasks:
 
 </details>
 
-<video width="100%" controls playsinline src="/videos/harper_commas.mp4"></video>
+<video width="100%" controls playsinline src="/videos/harper_comma_video_update.mp4"></video>
