@@ -6,7 +6,7 @@
   - "blog"
 "image": null
 "featured": false
-"draft": true
+"draft": false
 ---
 
 # Using Headless WordPress 
