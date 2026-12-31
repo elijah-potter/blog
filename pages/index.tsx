@@ -13,6 +13,8 @@ const iconLinks = [
 		"/icons/harper.svg",
 		"Harper, a Grammar Checker for Developers",
 	],
+	["https://x.com/theleastsirius", "/icons/x.svg", "Twitter / X"],
+	["https://github.com/elijah-potter/", "/icons/github.svg", "GitHub"],
 	[
 		"https://github.com/elijah-potter/thrax-language",
 		"/icons/thrax_logo.svg",
@@ -38,8 +40,6 @@ const iconLinks = [
 		"/icons/bluesky.svg",
 		"Bluesky",
 	],
-	["https://x.com/theleastsirius", "/icons/x.svg", "Twitter / X"],
-	["https://github.com/elijah-potter/", "/icons/github.svg", "GitHub"],
 ];
 
 export async function getStaticProps() {
